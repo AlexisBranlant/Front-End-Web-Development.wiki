@@ -1,3 +1,20 @@
+# Pourquoi définir une architecture front end ?  
+• GARANTIR LA PERFORMANCE  
+• GARANTIR LA PRODUCTIVITÉ  
+• GARANTIR LA MAINTENABILITÉ & L’ÉVOLUTIVITÉ  
+
+# Définir une architecture, c'est quoi réellement ?   
+## 1 DÉFINIR LES CONVENTIONS  
+Règles de nommage, découpage des composants, règles d’indentation  
+
+## 2 CHOISIR LES BONNES MÉTHODES ET BONS  
+Frameworks, méthodo css (bem, smacss, oocss…), bibliothèques js (backbone, reactjs…), pré et post-processeur (css
+next, saas, less…)      
+
+## 3 METTRE EN PLACE DES PROTOCOLES DE DÉVELOPPEMENT  
+Système d’intégration continue (jenkins, docker, maven…), outils de linting (eslint, jshint…), task runners (webpack, grunt, gulp…)  
+
+
 # Dossiers
 
 ## src
